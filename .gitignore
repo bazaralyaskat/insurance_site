@@ -1,0 +1,8 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+# іске қосқанда автоматты жасалады
+insurance.db
+жаңа_деректер.csv
+secret.key
